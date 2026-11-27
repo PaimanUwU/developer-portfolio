@@ -79,11 +79,11 @@
   line-height: 1.5;
 }
 
-@media (min-width: 58rem) {
-  * {
-    cursor: none !important;
-  }
-}
+/* @media (min-width: 58rem) { */
+/*   * { */
+/*     cursor: none !important; */
+/*   } */
+/* } */
 
 html {
   scroll-behavior: smooth;

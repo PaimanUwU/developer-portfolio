@@ -4,7 +4,7 @@ import LoadingScreen from "../components/LoadingScreen.tsx";
 import Navbar from "../components/Navbar.tsx";
 import MobileMenu from "../components/MobileMenu.tsx";
 import Footer from "../components/sections/Footer.tsx";
-import CustomCursor from "../components/CustomCursor.tsx";
+// import CustomCursor from "../components/CustomCursor.tsx";
 import SmoothScroll from "../components/SmoothScroll.tsx";
 import { ClientRouter } from "astro:transitions";
 import Breadcrumb from "../components/Breadcrumb.tsx";
@@ -40,7 +40,7 @@ const { home, path = "PaimanUwU" } = Astro.props;
   </head>
   <body class="bg-white text-black overflow-x-hidden">
     <LoadingScreen client:load transition:persist />
-    <CustomCursor client:load transition:persist />
+    <!-- <CustomCursor client:load transition:persist /> -->
     <SmoothScroll client:load />
 
     <div class="absolute z-30 top-0 h-full w-fit flex-none">
